@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
+  },{id: "nav-cv",
+          title: "cv",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-publications",
           title: "publications",
           description: "",
           section: "Navigation",
@@ -23,40 +30,329 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "post-google-gemini-updates-flash-1-5-gemma-2-and-project-astra",
-        
-          title: 'Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
-        section: "Posts",
+        },{id: "nav-notes",
+          title: "notes",
+          description: "Learning notes on computational mechanics, scientific computing, and artificial",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/notes/";
+          },
+        },{id: "note-notes-ai",
+        title: "Artificial Intelligence",
+        description: "Notes on artificial intelligence, with a focus on the logical reasoning and mathematical foundations behind the algorithms.",
+        section: "Notes",
         handler: () => {
-          
-            window.open("https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/", "_blank");
-          
+          window.location.href = "/notes/ai/";
         },
-      },{id: "post-displaying-external-posts-on-your-al-folio-blog",
-        
-          title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-        
-        description: "",
-        section: "Posts",
+      },{id: "note-notes-ai-sparse-ad",
+        title: "An illustrated guide to automatic sparse differentiation",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
         handler: () => {
-          
-            window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-          
+          window.location.href = "/notes/ai/sparse_ad/";
         },
-      },{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
-          description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "projects-difflib",
+      },{id: "note-notes-ai-unified-diffusion",
+        title: "Understanding Diffusion Models: A Unified Perspective",
+        description: "The goal of generative modeling is to learn to $model$ its true data distribution $p(\u0026#92;boldsymbol{x})$.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/ai/unified_diffusion/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-1",
+        title: "Chapter 2  Direct Approach for Discrete Systems",
+        description: "Step 1. Preprocessing",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_1/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-2",
+        title: "Chapter 3 Strong and weak forms of one-dimensional problems",
+        description: "**Strong form**: Governing equations along with the boundary conditions",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_2/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-3",
+        title: "Chapter 4 Approximation of trial solutions, weight functions and Gauss quadrature for one-dimensional...",
+        description: "Continuity + Completeness -----\u003e Convergence of FEM",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_3/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-4",
+        title: "Chapter 5 Finite element formulation for one-dimensional problem",
+        description: "**Discretization** : Weak form ----\u003e a finite number of discrete equations (System equations)",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_4/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-5",
+        title: "Chapter 6 Strong and weak forms for multidimensional scalar field problems",
+        description: "**Green's theorem**:",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_5/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish-fish-fem-6",
+        title: "Chapter 7 Approximations of trial solutions, weight functions and guass quadrature for multidimensional...",
+        description: "Improve the solution of the finite element soulutions: 1) Element size $h\u0026#92;rightarrow0$ , 2) Higher order approximation polynominal",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/Fish_FEM_6/";
+        },
+      },{id: "note-notes-fem-2007-jacob-fish",
+        title: "About this book",
+        description: "@book{fish2007first,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2007_jacob_fish/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-1-2",
+        title: "Chapter 1 Preliminary Concepts",
+        description: "Cartesian vectors: ~",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_1.2/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-1-3",
+        title: "Chapter 1 Preliminary Concepts",
+        description: "**Surface traction** is defined as the internal force per unit area or the force intensity acting on the cut plane with normal $\u0026#92;boldsymbol{n}$ acting on a specific point $P$:",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_1.3/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-1-4",
+        title: "Chapter 1 Preliminary Concepts",
+        description: "Three fundamental laws of mechanics:",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_1.4/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-1-5",
+        title: "Chapter 1 Preliminary Concepts",
+        description: "Element level approximations (polynomial) of solutions",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_1.5/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-2",
+        title: "Chapter 2 Nonlinear Finite Element Analysis Procedure",
+        description: "~",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_2/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-3-1",
+        title: "Chapter 3 Element Analysis for Nonlinear Elastic Systems",
+        description: "~",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_3.1/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-4-1-2",
+        title: "Chapter 4 Element Analysis for Elastoplastic Problems",
+        description: "The *hypoelasticity* constitutive relation is given in terms of the rate of stress and strain, where the **rate** means an **increment** in static analysis.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_4.1\u00262/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-4-3",
+        title: "Chapter 4 Element Analysis for Elastoplastic Problems",
+        description: "The **maximum shear stress** can be defined with the three **principal stresses** $\u0026#92;sigma\u0026#95;1\u0026#92;geq\u0026#92;sigma\u0026#95;2\u0026#92;geq\u0026#92;sigma\u0026#95;3$ as follows:",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_4.3/";
+        },
+      },{id: "note-notes-fem-2015-kim",
+        title: "About this book",
+        description: "@book{kim2026introduction,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/";
+        },
+      },{id: "note-notes-fem-civil-euler-bernoulli",
+        title: "Euler-Bernoulli Beam Element",
+        description: "The Euler-Bernoulli beam theory states that **cross-sections remain plane and perpendicular to the neutral axis after deformation**. This implies that transverse shear deformation is zero. The theory directly describes axial deformation and bending; torsion is not part of the original kinematic hypothesis but can be superimposed independently via Saint-Venant's torsion theory. The following derivations assume **linear elasticity** and **small deformations**. Extension to large deformations will be discussed later.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/civil/euler_bernoulli/";
+        },
+      },{id: "note-notes-fem",
+        title: "Finite Element Method",
+        description: "Notes on the finite element method, covering theory, implementation, and applications, particularly in solid mechanics.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/";
+        },
+      },{id: "note-notes-misc-chen-01-stress",
+        title: "Chapter 1 Stress analysis",
+        description: "\u0026#92;left[",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/chen/01_stress/";
+        },
+      },{id: "note-notes-misc-chen-02-strain",
+        title: "Chapter 2 Strain analysis",
+        description: "物体内物质点A的位置矢量 $\u0026#92;pmb{r}=x\u0026#92;pmb{e}\u0026#95;x+y\u0026#92;pmb{e}\u0026#95;y+z\u0026#92;pmb{e}\u0026#95;z$，外力作用下A的位置矢量变为 $\u0026#92;pmb{R}=x\u0026#39;\u0026#92;pmb{e}\u0026#95;x+y\u0026#39;\u0026#92;pmb{e}\u0026#95;y+z\u0026#39;\u0026#92;pmb{e}\u0026#95;z$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/chen/02_strain/";
+        },
+      },{id: "note-notes-misc-chen",
+        title: "About this book",
+        description: "@book{Chen2007,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/chen/";
+        },
+      },{id: "note-notes-misc-cm-rxd-day-01",
+        title: "理论架构",
+        description: "函数逼近（全局，分段（网格，点集））",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/cm_rxd/day_01/";
+        },
+      },{id: "note-notes-misc-cm-rxd-day-02",
+        title: "无网格方法",
+        description: "Technical notes by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/cm_rxd/day_02/";
+        },
+      },{id: "note-notes-misc-constitutive-bai",
+        title: "Tensor calculus and constitutive relations",
+        description: "Similarly, we have",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/constitutive_bai/";
+        },
+      },{id: "note-notes-misc-elastic-surface",
+        title: "Homogenization - elastic modulus at different angles",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/elastic_surface/";
+        },
+      },{id: "note-notes-misc-fdm",
+        title: "Finite difference method",
+        description: "From the Taylor series expansion, we can get",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/fdm/";
+        },
+      },{id: "note-notes-misc-fem-notes-01-equation",
+        title: "Strong and Weak form",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/fem_notes/01.equation/";
+        },
+      },{id: "note-notes-misc-fem-notes-02-discretization",
+        title: "Finite element discretization",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/fem_notes/02.discretization/";
+        },
+      },{id: "note-notes-misc-fem-notes-05-bc-neumann",
+        title: "Neumann boundary conditions",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/fem_notes/05.bc_neumann/";
+        },
+      },{id: "note-notes-misc-fem-notes-refer",
+        title: "Surface integral",
+        description: "parameterized cell$\u0026#92;quad\u0026#92;leftarrow\u0026#92;quad$reference cell$\u0026#92;quad\u0026#92;leftarrow\u0026#92;quad$physical cell",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/fem_notes/refer/";
+        },
+      },{id: "note-notes-misc",
+        title: "Miscellaneous",
+        description: "Notes on various topics in related to scientific computing, continuum mechanics, and numerical methods.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/";
+        },
+      },{id: "note-notes-misc-kinematics-bonet",
+        title: "Chapter 4 Kinematics",
+        description: "motion of particle $\u0026#92;rightarrow$ mapping $\u0026#92;phi$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/kinematics_bonet/";
+        },
+      },{id: "note-notes-misc-linear-elasticity",
+        title: "Linear elasticity",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/linear_elasticity/";
+        },
+      },{id: "note-notes-misc-python-ode",
+        title: "About this book",
+        description: "@book{Sundnes2024,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-appendix",
+        title: "Appendix",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_appendix/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-ch1",
+        title: "Chapter 1 Programming a Simple ODE Solver",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_ch1/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-ch2",
+        title: "Chapter 2 Improving the Accuracy",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_ch2/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-ch3",
+        title: "Chapter 3 Stable Solvers for Stiff ODE Systems",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_ch3/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-ch4",
+        title: "Chapter 4 Adaptive Time Step Methods",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_ch4/";
+        },
+      },{id: "note-notes-misc-python-ode-pyode-ch5",
+        title: "Chapter 5 Modeling Infectious Diseases",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/python_ode/pyode_ch5/";
+        },
+      },{id: "note-notes-misc-tensor-eigenchris",
+        title: "Tensors for begineers",
+        description: "+ **Tensor** : an object is ```invariant``` under a change of coordinates, and ...\\",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/tensor_eigenchris/";
+        },
+      },{id: "note-notes-misc-tensor-holzapfel",
+        title: "Chapter 1 Introduction to Vectors and Tensors",
+        description: "**Kronecker delta**  $\u0026#92;,\u0026#92;delta\u0026#95;{ij} = \u0026#92;boldsymbol{e}\u0026#95;i\u0026#92;cdot\u0026#92;boldsymbol{e}\u0026#95;j$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/misc/tensor_holzapfel/";
+        },
+      },{id: "projects-difflib",
           title: 'DiffLiB',
           description: "High-fidelity and differentiable simulation framework for lithium-ion batteries",
           section: "Projects",handler: () => {
@@ -71,17 +367,19 @@ ninja.data = [{
           description: "A Differentiable Finite Element Method Library based on JAX (Collaborator)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/jax_fem/";
-            },},{id: "teachings-data-science-fundamentals",
-          title: 'Data Science Fundamentals',
-          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/data-science-fundamentals/";
-            },},{id: "teachings-introduction-to-machine-learning",
-          title: 'Introduction to Machine Learning',
-          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/introduction-to-machine-learning/";
+            },},{id: "projects-topax",
+          title: 'topax',
+          description: "Topology optimization with differentiable finite element analysis",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/topax/";
             },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/cv.pdf", "_blank");
+        },
+      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
