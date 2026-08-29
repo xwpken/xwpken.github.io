@@ -1,4 +1,5 @@
 _site
+.DS_Store
 .bundle
 .DS_store
 .idea
@@ -9,7 +10,6 @@ _site
 .tweet-cache
 .venv
 assets/libs/
-assets/rendercv/rendercv_output/*.typ
 Gemfile.lock
 node_modules/
 vendor

@@ -1,0 +1,30 @@
+<article class="selected-project-row">
+  <div class="selected-project-row__name">{{ project.title }}</div>
+
+  <div class="selected-project-row__logo{% if project.featured_media_crop == 'right-half' %} selected-project-row__logo--cropped{% endif %}">
+        {% if project.featured_media %}
+          {% if project.featured_media_crop == 'right-half' %}
+            <div
+              class="selected-project-media selected-project-media--right-half"
+              style="background-image: url('{{ project.featured_media }}');"
+              role="img"
+              aria-label="{{ project.title }} stress-constrained optimization animation"
+            ></div>
+          {% else %}
+            <img class="selected-project-media" src="{{ project.featured_media }}" alt="{{ project.title }} example animation" loading="eager">
+          {% endif %}
+        {% elsif project.img %}
+      <div style="--project-media-scale: {{ project.media_scale | default: 1.45 }}; --project-media-offset-y: {{ project.media_offset_y | default: 0 }};">
+        {% include figure.liquid loading="eager" path=project.img sizes="224px" alt=project.title class="selected-project-media" %}
+      </div>
+    {% endif %}
+  </div>
+
+  <p class="selected-project-row__description">{{ project.description }}</p>
+
+  <div class="selected-project-row__link">
+    <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}" target="_blank" rel="noopener">
+      GitHub <i class="fa-solid fa-arrow-up-right-from-square fa-xs"></i>
+    </a>
+  </div>
+</article>

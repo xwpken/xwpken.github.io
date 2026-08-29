@@ -25,7 +25,7 @@ ninja.data = [
           {%- unless child.title == 'divider' -%}
             {
               {%- assign title = child.title | escape | strip -%}
-              {%- if child.permalink contains "/blog/" -%}{%- assign url = "/blog/" -%} {%- else -%}{%- assign url = child.permalink -%}{%- endif -%}
+              {%- if child.permalink contains "/notes/" -%}{%- assign url = "/notes/" -%} {%- else -%}{%- assign url = child.permalink -%}{%- endif -%}
               id: "dropdown-{{ title | slugify }}",
               title: "{{ title | truncatewords: 13 }}",
               description: "{{ child.description | strip_html | strip_newlines | escape | strip }}",
@@ -40,7 +40,7 @@ ninja.data = [
       {%- else -%}
         {
           {%- assign title = p.title | escape | strip -%}
-          {%- if p.permalink contains "/blog/" -%}{%- assign url = "/blog/" -%} {%- else -%}{%- assign url = p.url -%}{%- endif -%}
+          {%- if p.permalink contains "/notes/" -%}{%- assign url = "/notes/" -%} {%- else -%}{%- assign url = p.url -%}{%- endif -%}
           id: "nav-{{ title | slugify }}",
           title: "{{ title | truncatewords: 13 }}",
           description: "{{ p.description | strip_html | strip_newlines | escape | strip }}",
@@ -78,8 +78,23 @@ ninja.data = [
       },
     {%- endfor -%}
   {%- endif -%}
+  {%- assign note_pages = site.pages | where: "note_generated", true -%}
+  {%- for note in note_pages -%}
+    {%- unless note.url == '/notes/' -%}
+      {
+        {%- assign title = note.title | escape | strip -%}
+        id: {{ note.url | slugify | prepend: "note-" | jsonify }},
+        title: {{ title | truncatewords: 13 | jsonify }},
+        description: {{ note.description | strip_html | strip_newlines | strip | jsonify }},
+        section: "Notes",
+        handler: () => {
+          window.location.href = {{ note.url | relative_url | jsonify }};
+        },
+      },
+    {%- endunless -%}
+  {%- endfor -%}
   {%- for collection in site.collections -%}
-    {%- if collection.label != 'posts' -%}
+    {%- if collection.label != 'posts' and collection.output -%}
       {%- for item in collection.docs -%}
         {
           {%- if item.inline -%}

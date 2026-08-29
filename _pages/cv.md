@@ -1,9 +1,20 @@
 ---
 layout: page
 permalink: /cv/
-title: CV
-nav: false
-nav_order: 5
+title: cv
+nav: true
+nav_order: 1
 ---
 
-<embed src="/assets/pdf/example_pdf.pdf" type="application/pdf" style="width:100%; height:1000px; margin-left: auto; margin-right: auto;" frameborder="0"/>
+{% if site.data.socials.cv_pdf %}
+  {% if site.data.socials.cv_pdf contains '://' %}
+    {% assign cv_pdf_url = site.data.socials.cv_pdf %}
+  {% else %}
+    {% assign cv_pdf_url = site.data.socials.cv_pdf | relative_url %}
+  {% endif %}
+
+  <iframe class="cv-pdf-frame" src="{{ cv_pdf_url }}" title="Weipeng Xu CV"></iframe>
+  <p class="cv-pdf-download"><a href="{{ cv_pdf_url }}" target="_blank" rel="noopener">Open or download the PDF</a></p>
+{% else %}
+  <p>The CV PDF has not been published yet.</p>
+{% endif %}

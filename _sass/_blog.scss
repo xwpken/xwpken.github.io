@@ -165,3 +165,245 @@
     }
   }
 }
+
+/* Markdown-only technical notes. The accent line intentionally uses the
+   site's theme color so it follows both the light and dark palettes. */
+.technical-note {
+  min-width: 0;
+  overflow-wrap: anywhere;
+
+  img {
+    height: auto;
+    max-width: 100%;
+  }
+
+  mjx-container[display="true"] {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+
+  blockquote {
+    background: var(--global-code-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.6rem;
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+    padding: 1rem 1.15rem 1rem 2.5rem;
+    position: relative;
+
+    &::before {
+      color: var(--global-theme-color);
+      content: "“";
+      font-family: Georgia, serif;
+      font-size: 2.4rem;
+      left: 0.75rem;
+      line-height: 1;
+      position: absolute;
+      top: 0.55rem;
+    }
+  }
+}
+
+/* Keep the heading scale of Markdown-generated notes compact and consistent
+   across both article pages and directory overview pages. */
+.technical-note .post-content,
+.notes-index .post-content {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+  }
+
+  h4 {
+    font-size: 1.15rem;
+  }
+
+  h5 {
+    font-size: 1rem;
+  }
+
+  h6 {
+    font-size: 0.9rem;
+  }
+}
+
+.note-figure {
+  margin: 1.5rem auto;
+  text-align: center;
+
+  img {
+    border-radius: 0.4rem;
+    height: auto;
+    max-width: 100%;
+  }
+
+  figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+  }
+}
+
+.book-overview {
+  align-items: start;
+  display: grid;
+  gap: 2.25rem;
+  grid-template-columns: minmax(0, 30rem) 9rem;
+  margin: 1.25rem 0 2rem;
+  max-width: 42rem;
+}
+
+.book-overview__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.book-bibtex {
+  background: var(--global-code-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  font-size: 0.72rem;
+  margin-bottom: 0;
+  overflow-x: auto;
+  padding: 0.8rem;
+}
+
+.book-cover {
+  margin: 0;
+  text-align: center;
+
+  img {
+    border-radius: 0.4rem;
+    height: auto;
+    width: 9rem;
+  }
+
+  figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.72rem;
+    line-height: 1.35;
+    margin-top: 0.45rem;
+  }
+}
+
+.jupyter-notebook-iframe-container {
+  min-height: 20rem;
+  overflow: hidden;
+  position: relative;
+
+  iframe {
+    display: block;
+  }
+}
+
+.notes-topic-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 2rem;
+}
+
+.notes-topic-card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-height: 10rem;
+  padding: 1.25rem;
+  text-decoration: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    box-shadow: 0 0.85rem 1.8rem rgba(0, 102, 178, 0.12);
+    text-decoration: none;
+    transform: translateY(-0.2rem);
+  }
+}
+
+.notes-topic-card__title {
+  color: var(--global-text-color);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.notes-topic-card__description {
+  color: var(--global-text-color-light);
+  flex: 1;
+  line-height: 1.55;
+}
+
+.notes-topic-card__action {
+  color: var(--global-theme-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.note-breadcrumbs {
+  align-items: center;
+  color: var(--global-text-color-light);
+  display: flex;
+  font-size: 0.875rem;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+
+  a {
+    color: var(--global-theme-color);
+  }
+}
+
+.note-pagination {
+  border-top: 1px solid var(--global-divider-color);
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+
+  div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  span {
+    color: var(--global-text-color-light);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+  }
+
+  .note-pagination__next {
+    text-align: right;
+  }
+}
+
+@media (max-width: 576px) {
+  .notes-topic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .book-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .technical-note {
+    padding-left: 0;
+  }
+
+  .note-pagination {
+    grid-template-columns: 1fr;
+  }
+
+  .note-pagination__next {
+    text-align: left;
+  }
+}

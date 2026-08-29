@@ -1,0 +1,7 @@
+{% assign selected_projects = site.projects | where: 'featured', true | sort: 'importance' %}
+
+<div class="selected-projects">
+  {% for project in selected_projects %}
+    {% include project_row.liquid %}
+  {% endfor %}
+</div>
