@@ -99,6 +99,11 @@
       }
 
       .links {
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+
         a.btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);
@@ -115,6 +120,16 @@
         }
         a.award.btn {
           border-color: var(--global-highlight-color);
+        }
+
+        .google-scholar-badge {
+          display: inline-flex;
+          line-height: 1;
+
+          img {
+            display: block;
+            height: 20px;
+          }
         }
       }
 
