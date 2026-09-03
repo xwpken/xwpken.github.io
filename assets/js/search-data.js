@@ -142,12 +142,19 @@ ninja.data = [{
         handler: () => {
           window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_2/";
         },
-      },{id: "note-notes-fem-2015-kim-nlfem-kim-3-1",
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-3-2",
         title: "Chapter 3 Element Analysis for Nonlinear Elastic Systems",
-        description: "~",
+        description: "The description of the mapping from initial to current configuration is given by",
         section: "Notes",
         handler: () => {
-          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_3.1/";
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_3.2/";
+        },
+      },{id: "note-notes-fem-2015-kim-nlfem-kim-3-3",
+        title: "Chapter 3 Element Analysis for Nonlinear Elastic Systems",
+        description: "Technical notes by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2015_kim/NLFEM_KIM_3.3/";
         },
       },{id: "note-notes-fem-2015-kim-nlfem-kim-4-1-2",
         title: "Chapter 4 Element Analysis for Elastoplastic Problems",
