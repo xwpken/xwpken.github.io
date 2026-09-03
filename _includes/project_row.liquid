@@ -11,7 +11,13 @@
               aria-label="{{ project.title }} stress-constrained optimization animation"
             ></div>
           {% else %}
-            <img class="selected-project-media" src="{{ project.featured_media }}" alt="{{ project.title }} example animation" loading="eager">
+            <img
+              class="selected-project-media"
+              src="{{ project.featured_media }}"
+              alt="{{ project.title }} example animation"
+              loading="eager"
+              style="--project-media-scale: {{ project.media_scale | default: 1.45 }}; --project-media-offset-y: {{ project.media_offset_y | default: 0 }};"
+            >
           {% endif %}
         {% elsif project.img %}
       <div style="--project-media-scale: {{ project.media_scale | default: 1.45 }}; --project-media-offset-y: {{ project.media_offset_y | default: 0 }};">

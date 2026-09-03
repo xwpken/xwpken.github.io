@@ -230,7 +230,7 @@ ul.task-list input[type="checkbox"] {
 }
 
 .selected-projects:not(.project-list) .selected-project-media {
-  transform: scale(1.35);
+  transform: translateY(var(--project-media-offset-y, 0)) scale(var(--project-media-scale, 1.35));
 }
 
 .selected-project-row__logo--cropped {

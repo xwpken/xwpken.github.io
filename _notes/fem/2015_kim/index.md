@@ -31,7 +31,7 @@
 
 ### Chapter 3 Element Analysis for Nonlinear Elastic Systems
 
-- [3.1 Introduction](NLFEM_KIM_3.1.md)
+- [3.2 Stress and Strain Measures in Large Deformation](NLFEM_KIM_3.1.md)
 
 ### Chapter 4 Finite Element Analysis for Elastoplastic Problems
 
