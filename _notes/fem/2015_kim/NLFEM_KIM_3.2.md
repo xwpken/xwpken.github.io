@@ -1,6 +1,6 @@
 # Chapter 3 Element Analysis for Nonlinear Elastic Systems
 
-> Last updated: 01 Sep 2026 
+> Last updated: 08 Sep 2026 
 
 ## 3.2 Stress and Strain Measures in Large Deformation
 
@@ -122,14 +122,68 @@ where $\sqrt{\boldsymbol{\Lambda}} = \text{diag}(\lambda_1, \lambda_2, \lambda_3
 
 ### 3.2.4 Deformation of Surface and Volume
 
+#### Volume Changes
+
 The infinitesimal volume element in the reference and current configurations can be expressed as
 
 $$
 dV_0 = d\boldsymbol{X}^1 \cdot (d\boldsymbol{X}^2 \times d\boldsymbol{X}^3), \quad dV_x = d\boldsymbol{x}^1 \cdot (d\boldsymbol{x}^2 \times d\boldsymbol{x}^3)
 $$
 
+and the relationship between the two volume elements is given by
 
+$$
+dV_x = J dV_0
+$$
 
+where $J = \det(\boldsymbol{F})$ is the determinant of the deformation gradient. Thus, the volumetric strain can be defined as
+
+$$
+\frac{dV_x - dV_0}{dV_0} = J - 1
+$$
+
+which indicates that $J$ must be **positive** to ensure that the volume element does not collapse.
+
+With the above relationship, the integral of a function $f$ over the deformed configuration can be transformed to the undeformed configuration as
+
+$$
+\iiint_{\Omega_x} f \, d\Omega = \iiint_{\Omega_0} f J \, d\Omega
+$$
+
+where $J$ contains all the effects of changing geometry. 
+
+#### Area Changes
+
+<figure class="note-figure" style="text-align: center;">
+  <img src="pic/3.5.png" alt="Differential surfaces in the undeformed and deformed configurations" style="width: 60%;">
+  <figcaption>Differential surfaces in the undeformed and deformed configurations</figcaption>
+</figure>
+
+The infinitesimal area element in the reference and current configurations can be expressed as
+
+$$
+\boldsymbol{N} dS_0 = d\boldsymbol{X}^1 \times d\boldsymbol{X}^2, \quad \boldsymbol{n} dS_x = d\boldsymbol{x}^1 \times d\boldsymbol{x}^2
+$$
+
+where $\boldsymbol{N}$ and $\boldsymbol{n}$ are the unit normal vectors in the reference and current configurations, respectively. The relationship between the two area elements is given by
+
+$$
+\boldsymbol{n} dS_x = J \boldsymbol{F}^{-\top} \boldsymbol{N} dS_0
+$$
+
+where $\boldsymbol{n}$ can be expressed as
+
+$$
+\boldsymbol{n} = \frac{\boldsymbol{F}^{-\top}(\boldsymbol{x})\boldsymbol{N}(\boldsymbol{X})}{\Vert \boldsymbol{F}^{-\top}(\boldsymbol{x})\boldsymbol{N}(\boldsymbol{X}) \Vert}
+$$
+
+where $\Vert\boldsymbol{a}\Vert=(\boldsymbol{a} \cdot \boldsymbol{a})^{1/2}$ denotes the Euclidean norm of the vector $\boldsymbol{a}$. Thus, we have
+
+$$
+dS_x = J \Vert \boldsymbol{F}^{-\top}(\boldsymbol{x})\boldsymbol{N}(\boldsymbol{X}) \Vert dS_0
+$$
+
+which indicates the deformed surface $dS_x$ depends on both $J$ and the unit normal vector in the reference configuration.
 
 ### 3.2.5 Cauchy and Piola-Kirchhoff Stresses
 

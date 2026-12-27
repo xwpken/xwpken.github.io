@@ -14,7 +14,7 @@
 }</pre>
   </div>
   <figure class="book-cover">
-    <img src="https://onlinelibrary.wiley.com/cms/asset/ade6d388-3436-48a5-935f-1a2e1b1f553b/9780470510858.cover.gif" alt="A First Course in Finite Elements cover" />
+    <img src="https://onlinelibrary.wiley.com/cms/asset/ade6d388-3436-48a5-935f-1a2e1b1f553b/9780470510858.cover.gif" alt="A First Course in Finite Elements cover" onerror="this.onerror=null;this.src='/assets/img/notes/default-book-cover.svg';" />
     <figcaption>A First Course in Finite Elements</figcaption>
   </figure>
 </div>

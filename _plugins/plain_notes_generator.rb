@@ -5,6 +5,7 @@ require "pathname"
 require "digest"
 require "fileutils"
 require "cgi"
+require "yaml"
 require "jekyll-jupyter-notebook"
 
 module Jekyll
@@ -14,6 +15,7 @@ module Jekyll
     MARKDOWN_EXTENSIONS = [".md", ".markdown"].freeze
     NOTEBOOK_EXTENSION = ".ipynb"
     SECTION_ORDER = {
+      "continuum" => 5,
       "fem" => 10,
       "ai" => 20,
       "bayes" => 30,
@@ -24,6 +26,15 @@ module Jekyll
 
     def strip_front_matter(content)
       content.sub(/\A---\s*\r?\n.*?\r?\n---\s*\r?\n/m, "")
+    end
+
+    def front_matter(content)
+      match = content.match(/\A---\s*\r?\n(.*?)\r?\n---\s*\r?\n/m)
+      return {} unless match
+
+      YAML.safe_load(match[1], aliases: false) || {}
+    rescue Psych::Exception
+      {}
     end
 
     def normalize_markdown(content)
@@ -172,6 +183,7 @@ module Jekyll
       {
         "ai" => "Artificial Intelligence",
         "bayes" => "Bayesian Inference",
+        "continuum" => "Continuum Mechanics",
         "fem" => "Finite Element Method",
         "misc" => "Miscellaneous",
       }.fetch(section, humanize(section))
@@ -312,16 +324,21 @@ module Jekyll
       metadata = PlainNotes.path_metadata(relative_path)
       super(site, site.source, metadata[:output_directory], "index.md")
 
-      markdown = PlainNotes.strip_front_matter(File.read(source_path, encoding: "UTF-8"))
+      raw = File.read(source_path, encoding: "UTF-8")
+      front_matter = PlainNotes.front_matter(raw)
+      markdown = PlainNotes.strip_front_matter(raw)
       markdown = PlainNotes.normalize_markdown(markdown)
       self.content = PlainNotes.rewrite_relative_links(markdown, relative_path, notes_root)
+      title = PlainNotes.title_from_markdown(markdown, metadata[:basename])
+      description = front_matter["description"].to_s.strip
+      description = PlainNotes.description_from_markdown(markdown) if description.empty?
       self.data = PlainNotes.page_data(
         relative_path,
-        PlainNotes.title_from_markdown(markdown, metadata[:basename]),
-        PlainNotes.description_from_markdown(markdown)
+        title,
+        description
       )
       self.data["note_group_title"] = PlainNotes.group_title_from_markdown(markdown, self.data["title"])
-      self.data["toc"] = { "sidebar" => "left" } unless metadata[:index_page]
+      self.data["note_toc"] = true unless metadata[:index_page]
     end
   end
 

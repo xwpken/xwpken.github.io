@@ -1,0 +1,16 @@
+<div class="robot-demo" id="robot-demo">
+  <div class="robot-demo__stage">
+    <canvas id="robot-canvas" aria-label="Two-link robot arm drawing a cantilever beam topology optimization result with inverse kinematics"></canvas>
+  </div>
+  <div class="robot-demo__controls">
+    <label class="robot-demo__control">
+      <span class="robot-demo__label">Speed</span>
+      <input id="robot-speed-slider" type="range" min="0.5" max="2" step="0.1" value="1">
+      <output id="robot-speed-out">1.0×</output>
+    </label>
+    <button type="button" class="robot-demo__toggle" id="robot-toggle">Pause</button>
+    <button type="button" class="robot-demo__toggle robot-demo__reset" id="robot-reset">Reset</button>
+    <span class="robot-demo__readout" id="robot-angles">IK</span>
+  </div>
+</div>
+<script src="{{ '/assets/js/soft-robot.js' | relative_url }}" defer></script>

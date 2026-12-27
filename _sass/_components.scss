@@ -413,3 +413,419 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// ---------------------------------------------------------------------------
+// Home page (about) — header, two-column intro/research + photo, education
+// ---------------------------------------------------------------------------
+
+.home-header {
+  margin-bottom: 0.85rem;
+
+  .post-title {
+    color: var(--global-text-color);
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin: 0 0 0.4rem;
+  }
+
+  .desc {
+    color: var(--global-text-color-light);
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+}
+
+.home-social {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 2.15rem;
+  gap: 1.15rem;
+  line-height: 1;
+  margin-bottom: 1.05rem;
+
+  a {
+    margin: 0;
+  }
+
+  a i::before {
+    color: var(--global-text-color-light);
+    transition: color 160ms ease;
+  }
+
+  a:hover i::before {
+    color: var(--global-theme-color);
+  }
+}
+
+.home-top {
+  align-items: start;
+  display: grid;
+  gap: 2.25rem;
+  grid-template-columns: minmax(0, 1fr) 282px;
+  margin-bottom: 0.4rem;
+}
+
+.home-top__main {
+  min-width: 0;
+}
+
+.home-top .home-content > p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.home-top__photo {
+  min-height: 0;
+  position: relative;
+}
+
+.home-top__photo figure {
+  display: block;
+  margin: 0;
+}
+
+.home-top__photo picture {
+  display: block;
+  width: 100%;
+}
+
+.home-top__photo img {
+  aspect-ratio: 3 / 4;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 1.15rem;
+  box-shadow: 0 0.8rem 1.7rem rgba(0, 0, 0, 0.12);
+  display: block;
+  height: auto;
+  object-fit: cover;
+  object-position: center 28%;
+  width: 100%;
+}
+
+.home-section-title {
+  align-items: center;
+  color: var(--global-text-color);
+  display: flex;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin: 2.3rem 0 1.05rem;
+  text-transform: uppercase;
+
+  &::after {
+    background: var(--global-divider-color);
+    content: "";
+    flex: 1 1 auto;
+    height: 1px;
+    margin-left: 1.1rem;
+  }
+
+  a {
+    border-bottom: 0 !important;
+    text-decoration: none;
+  }
+}
+
+.education-list {
+  margin: 0;
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    align-items: start;
+    display: grid;
+    font-size: 1.02rem;
+    gap: 2rem;
+    grid-template-columns: 8.3rem minmax(0, 1fr);
+    line-height: 1.65;
+  }
+}
+
+.news-meta {
+  align-items: center;
+  display: flex;
+  gap: 0.45rem;
+  padding-top: 0.1rem;
+}
+
+.news-date {
+  color: var(--global-theme-color);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.news-emoji {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.education-item:first-child {
+  padding-top: 0.55rem;
+}
+
+.education-item {
+  border-bottom: 1px solid var(--global-divider-color);
+  display: grid;
+  gap: 0.2rem 2rem;
+  grid-template-areas: "period body logo";
+  grid-template-columns: 8.3rem minmax(0, 1fr) 96px;
+  padding: 1.15rem 0.15rem;
+}
+
+.education-period {
+  color: var(--global-theme-color);
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  grid-area: period;
+  letter-spacing: 0.03em;
+  padding-top: 0.2rem;
+  white-space: nowrap;
+}
+
+.education-body {
+  grid-area: body;
+  min-width: 0;
+}
+
+.education-logo {
+  align-items: center;
+  display: flex;
+  grid-area: logo;
+  height: 62px;
+  justify-content: center;
+}
+
+.education-logo img {
+  display: block;
+  height: 62px;
+  max-width: 96px;
+  width: auto;
+}
+
+html[data-theme="dark"] .education-logo img {
+  background: #ffffff;
+  border-radius: 0.6rem;
+  box-sizing: content-box;
+  height: 52px;
+  padding: 0.3rem;
+}
+
+.education-degree {
+  color: var(--global-text-color);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.education-school {
+  color: var(--global-text-color-light);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-top: 0.1rem;
+}
+
+.education-note {
+  color: var(--global-text-color-light);
+  font-size: 0.94rem;
+  line-height: 1.5;
+  margin-top: 0.15rem;
+}
+
+.robot-demo {
+  margin-top: -0.9rem;
+}
+
+.robot-demo__stage {
+  height: 280px;
+}
+
+.robot-demo__stage canvas {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.robot-demo__controls {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.35rem;
+  margin-top: 0.15rem;
+  padding: 0 0.1rem;
+}
+
+.robot-demo__control {
+  align-items: center;
+  display: flex;
+  gap: 0.55rem;
+  margin: 0;
+}
+
+.robot-demo__label {
+  color: var(--global-text-color-light);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.robot-demo__control output {
+  color: var(--global-text-color);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 2.7rem;
+  text-align: right;
+}
+
+.robot-demo__control input[type="range"] {
+  accent-color: var(--global-theme-color);
+  cursor: pointer;
+  height: 0.95rem;
+  margin: 0;
+  width: 108px;
+}
+
+.robot-demo__toggle {
+  background: none;
+  border: 0;
+  color: var(--global-text-color-light);
+  cursor: pointer;
+  font-size: 0.78rem;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.robot-demo__toggle:hover {
+  color: var(--global-theme-color);
+}
+
+.robot-demo__readout {
+  color: var(--global-text-color-light);
+  font-size: 0.77rem;
+  font-variant-numeric: tabular-nums;
+  margin-left: auto;
+}
+
+.robot-demo__readout span {
+  color: var(--global-text-color);
+  font-weight: 600;
+}
+
+.post .home-section-title + .publications {
+  margin-top: 0;
+}
+
+.post .publications ol.bibliography li {
+  margin-bottom: 1.4rem;
+}
+
+.post .publications ol.bibliography li:last-child {
+  margin-bottom: 0;
+}
+
+.post .publications ol.bibliography li .abbr abbr.badge {
+  display: block;
+  width: 6.8rem !important;
+}
+
+@media (max-width: 767.98px) {
+  .home-header {
+    text-align: center;
+  }
+
+  .home-header .post-title {
+    font-size: 2.2rem;
+  }
+
+  .home-social {
+    font-size: 1.75rem;
+    justify-content: center;
+    margin-bottom: 1.4rem;
+  }
+
+  .home-top {
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+
+  .home-top__photo {
+    margin: 0 auto;
+    order: -1;
+    width: 150px;
+  }
+
+  .home-top__photo figure {
+    position: static;
+  }
+
+  .home-top__photo picture {
+    height: auto;
+  }
+
+  .home-top__photo img {
+    aspect-ratio: 1 / 1;
+    height: auto;
+  }
+
+  .home-section-title {
+    font-size: 1.02rem;
+  }
+
+  .news-list li {
+    gap: 0.2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .news-meta {
+    padding-top: 0;
+  }
+
+  .education-item {
+    gap: 0.15rem 1rem;
+    grid-template-areas:
+      "period logo"
+      "body logo";
+    grid-template-columns: minmax(0, 1fr) 76px;
+    padding: 1rem 0;
+  }
+
+  .education-item:first-child {
+    padding-top: 0.55rem;
+  }
+
+  .education-period {
+    padding-top: 0;
+  }
+
+  .education-logo {
+    height: 52px;
+  }
+
+  .education-logo img {
+    height: 52px;
+    max-width: 76px;
+  }
+
+  html[data-theme="dark"] .education-logo img {
+    height: 44px;
+  }
+
+  .robot-demo__stage {
+    height: 210px;
+  }
+
+  .robot-demo__control input[type="range"] {
+    width: 92px;
+  }
+}

@@ -2,7 +2,7 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
+  <header class="post-header home-header">
     <h1 class="post-title">
     {% if site.title == 'blank' %}
       <span class="font-weight-bold">
@@ -12,38 +12,54 @@ layout: default
       {{ site.title }}
     {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
   </header>
 
-  <article>
-    {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
-          {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.25}}px, (min-width: 576px)
-      25vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
-            cache_bust=true
-          %}
+  {% if page.social %}
+    <div class="contact-icons home-social">{% social_links %}</div>
+  {% endif %}
+
+  <section class="home-top">
+    <div class="home-top__main">
+      <div class="home-content">{{ content }}</div>
+    </div>
+
+    {% if page.profile and page.profile.image %}
+      <div class="home-top__photo">
+        {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+        {% if page.profile.image_circular %}
+          {% assign profile_image_class = 'img-fluid rounded-circle' %}
+        {% else %}
+          {% assign profile_image_class = 'img-fluid' %}
         {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
+        {% capture sizes %}(min-width: {{ site.max_width }}) 260px, 140px{% endcapture %}
+        {%
+          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+          cache_bust=true
+        %}
       </div>
     {% endif %}
+  </section>
 
-    <div class="clearfix">{{ content }}</div>
+  <article>
+    {% comment %}
+    <h2 class="home-section-title">News</h2>
+    <ul class="news-list">
+      <li>
+        <span class="news-meta">
+          <span class="news-date">Sep 2026</span>
+          <span class="news-emoji" aria-hidden="true">🏆</span>
+        </span>
+        <span class="news-text">Won the <strong>Best in Track Award</strong> (Track 4: Differentiable Inference &amp; UQ) at the <a href="https://docs.pasteurlabs.ai/projects/tesseract-core/latest/blog/2026-09-30-tesseract-hackathon-winners/">Tesseract Hackathon</a>.</span>
+      </li>
+    </ul>
+    {% endcomment %}
+
+    {% include home_education.liquid %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2>
+      <h2 class="home-section-title">
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
       </h2>
       {% include news.liquid limit=true %}
@@ -51,7 +67,7 @@ layout: default
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2>
+      <h2 class="home-section-title">
         <a href="{{ '/notes/' | relative_url }}" style="color: inherit">latest posts</a>
       </h2>
       {% include latest_posts.liquid %}
@@ -59,7 +75,7 @@ layout: default
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2>
+      <h2 class="home-section-title">
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
@@ -71,15 +87,6 @@ layout: default
         <a href="{{ '/projects/' | relative_url }}" style="color: inherit">selected projects</a>
       </h2>
       {% include selected_projects.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

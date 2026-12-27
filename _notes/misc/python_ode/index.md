@@ -13,7 +13,7 @@
 }</pre>
   </div>
   <figure class="book-cover">
-    <img src="https://media.springernature.com/w316/springer-static/cover/book/978-3-031-46768-4.jpg?as=webp" alt="Solving Ordinary Differential Equations in Python cover" />
+    <img src="https://media.springernature.com/w316/springer-static/cover/book/978-3-031-46768-4.jpg?as=webp" alt="Solving Ordinary Differential Equations in Python cover" onerror="this.onerror=null;this.src='/assets/img/notes/default-book-cover.svg';" />
     <figcaption>Solving Ordinary Differential Equations in Python</figcaption>
   </figure>
 </div>

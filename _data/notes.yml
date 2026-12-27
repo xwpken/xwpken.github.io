@@ -1,0 +1,62 @@
+sections:
+  - id: continuum
+    title: Continuum Mechanics
+    url: /notes/continuum/
+    groups:
+      - items:
+          - title: Vectors and Tensors
+            meta: Gerhard A. Holzapfel · 2002
+            description: Chapter 1 notes on vector and tensor algebra from Nonlinear Solid Mechanics.
+            url: /notes/continuum/tensor_holzapfel/
+          - title: Tensors for Beginners
+            meta: Eigenchris · Video series
+            description: Notes from the Tensors for Beginners video series, covering tensors, covectors, coordinate transformations, and tensor products.
+            url: /notes/continuum/tensor_eigenchris/
+          - title: Elasticity and Plasticity (In Chinese)
+            meta: Mingxiang Chen · 2007
+            description: Notes on stress and strain analysis.
+            url: /notes/continuum/chen/
+            cover: https://www.ecsponline.com/book_2019/2024/f300/9787030187581-001004-fcv_pm300.jpg
+  - id: fem
+    title: Finite Element Method
+    url: /notes/fem/
+    groups:
+      - items:
+          - title: A First Course in Finite Elements
+            meta: Jacob Fish & Ted Belytschko · 2007
+            description: Notes on the direct approach, strong and weak forms, Gauss quadrature, and finite element formulations for one- and multi-dimensional problems.
+            url: /notes/fem/2007_jacob_fish/
+            cover: https://onlinelibrary.wiley.com/cms/asset/ade6d388-3436-48a5-935f-1a2e1b1f553b/9780470510858.cover.gif
+          - title: Introduction to Nonlinear Finite Element Analysis
+            meta: Nam-Ho Kim · 2015
+            description: Notes on nonlinear finite element procedures, nonlinear elasticity, and elastoplasticity.
+            url: /notes/fem/2015_kim/
+            cover: https://media.springernature.com/full/springer-static/cover-hires/book/978-3-032-09708-8?as=webp
+          - title: "Nonlinear Solid Mechanics for Finite Element Analysis: Statics"
+            meta: Javier Bonet, Antonio J. Gil & Richard D. Wood · 2016
+            description: Notes on finite strain kinematics, including deformation, strain measures, volume and area changes, and linearized kinematics.
+            url: /notes/fem/2016_bonet/
+            cover: https://assets.cambridge.org/97811071/15798/large_cover/9781107115798i.jpg
+  - id: ai
+    title: Artificial Intelligence
+    url: /notes/ai/
+    groups:
+      - items:
+          - title: An Illustrated Guide to Automatic Sparse Differentiation
+            meta: ICLR Blogposts · 2025
+            description: Notes on automatic differentiation and sparse derivatives for Jacobians and Hessians.
+            url: /notes/ai/sparse_ad/
+          - title: "Understanding Diffusion Models: A Unified Perspective"
+            meta: Calvin Luo · 2022
+            description: Notes on diffusion models, ELBO, VAEs, and score-based generative modeling.
+            url: /notes/ai/unified_diffusion/
+  - id: misc
+    title: Miscellaneous
+    url: /notes/misc/
+    groups:
+      - items:
+          - title: Solving Ordinary Differential Equations in Python
+            meta: Joakim Sundnes · 2024
+            description: Notes on ODE solvers in Python, from basic methods to stiff equations and adaptive step sizes.
+            url: /notes/misc/python_ode/
+            cover: https://media.springernature.com/w316/springer-static/cover/book/978-3-031-46768-4.jpg?as=webp

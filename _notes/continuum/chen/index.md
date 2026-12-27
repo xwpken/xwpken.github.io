@@ -13,7 +13,7 @@
 }</pre>
   </div>
   <figure class="book-cover">
-    <img src="https://www.ecsponline.com/book_2019/2024/f300/9787030187581-001004-fcv_pm300.jpg" alt="Elasticity and Plasticity cover" />
+    <img src="https://www.ecsponline.com/book_2019/2024/f300/9787030187581-001004-fcv_pm300.jpg" alt="Elasticity and Plasticity cover" onerror="this.onerror=null;this.src='/assets/img/notes/default-book-cover.svg';" />
     <figcaption>Elasticity and Plasticity</figcaption>
   </figure>
 </div>

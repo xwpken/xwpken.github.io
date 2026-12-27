@@ -1,0 +1,30 @@
+{% for group in include.section.groups %}
+  {% if group.title %}
+    <h3 class="notes-group__title">{{ group.title | escape }}</h3>
+  {% endif %}
+  <div class="note-book-list">
+    {% for item in group.items %}
+      {% assign fallback = '/assets/img/notes/default-book-cover.svg' | relative_url %}
+      {% if item.cover %}
+        {% assign cover = item.cover %}
+      {% else %}
+        {% assign cover = fallback %}
+      {% endif %}
+      <a class="note-book-card" href="{{ item.url | relative_url }}">
+        <figure class="note-book-card__cover">
+          <img src="{{ cover | escape }}" alt="{{ item.title | escape }} cover" loading="lazy" onerror="this.onerror=null;this.src='{{ fallback }}';">
+        </figure>
+        <div class="note-book-card__body">
+          <div class="note-book-card__title">{{ item.title | escape }}</div>
+          {% if item.meta %}
+            <div class="note-book-card__meta">{{ item.meta | escape }}</div>
+          {% endif %}
+          {% if item.description %}
+            <p class="note-book-card__description">{{ item.description | escape }}</p>
+          {% endif %}
+        </div>
+        <span class="note-book-card__action">Open <i class="fa-solid fa-arrow-up-right-from-square fa-xs" aria-hidden="true"></i></span>
+      </a>
+    {% endfor %}
+  </div>
+{% endfor %}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Default book cover illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fafd"/>
+      <stop offset="1" stop-color="#e1edf9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" rx="30" fill="url(#bg)"/>
+  <rect x="20" y="20" width="360" height="460" rx="22" fill="none" stroke="#c3d8eb" stroke-width="4"/>
+  <g fill="#ffffff" stroke="#0066b2" stroke-width="13" stroke-linejoin="round">
+    <path d="M88 170C122 148 168 150 200 184V338C168 322 122 320 88 332Z"/>
+    <path d="M312 170C278 148 232 150 200 184V338C232 322 278 320 312 332Z"/>
+  </g>
+  <path d="M200 184V338" fill="none" stroke="#0066b2" stroke-width="13" stroke-linecap="round"/>
+  <g fill="none" stroke="#79a3c9" stroke-width="9" stroke-linecap="round">
+    <path d="M116 216C136 207 160 209 180 222"/>
+    <path d="M116 250C136 241 160 243 180 256"/>
+    <path d="M116 284C134 276 152 277 166 287"/>
+    <path d="M284 216C264 207 240 209 220 222"/>
+    <path d="M284 250C264 241 240 243 220 256"/>
+    <path d="M284 284C266 276 248 277 234 287"/>
+  </g>
+</svg>

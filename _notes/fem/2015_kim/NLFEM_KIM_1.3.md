@@ -81,8 +81,8 @@ The Cauchy's Lemma, decomposition, and principal directions/strains for the stra
 
 ## 1.3.3 Stress-Strain Relationship
 
-<figure markdown="span">
-  ![Stress–strain diagram for a typical ductile material in tension](pic/1.11.png){ width="80%" }
+<figure class="note-figure" style="text-align: center;">
+  <img src="pic/1.11.png" alt="Stress–strain diagram for a typical ductile material in tension" style="width: 80%;">
   <figcaption>Stress–strain diagram for a typical ductile material in tension</figcaption>
 </figure>
 The stress-strain relationship for a general linear elastic material can be expressed as:

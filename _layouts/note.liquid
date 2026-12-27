@@ -13,24 +13,37 @@ layout: default
     {% endfor %}
   </nav>
 
-  <article class="post-content">
-    {{ content }}
-  </article>
+  <div class="note-layout{% unless page.note_toc %} note-layout--no-toc{% endunless %}">
+    <div class="note-main">
+      <article class="post-content">
+        {{ content }}
+      </article>
 
-  {% if page.previous_note or page.next_note %}
-    <nav class="note-pagination" aria-label="Notes navigation">
-      <div>
-        {% if page.previous_note %}
-          <span>Previous</span>
-          <a href="{{ page.previous_note.url | relative_url }}">{{ page.previous_note.title }}</a>
-        {% endif %}
-      </div>
-      <div class="note-pagination__next">
-        {% if page.next_note %}
-          <span>Next</span>
-          <a href="{{ page.next_note.url | relative_url }}">{{ page.next_note.title }}</a>
-        {% endif %}
-      </div>
-    </nav>
-  {% endif %}
+      {% if page.previous_note or page.next_note %}
+        <nav class="note-pagination" aria-label="Notes navigation">
+          <div>
+            {% if page.previous_note %}
+              <span>Previous</span>
+              <a href="{{ page.previous_note.url | relative_url }}">{{ page.previous_note.title }}</a>
+            {% endif %}
+          </div>
+          <div class="note-pagination__next">
+            {% if page.next_note %}
+              <span>Next</span>
+              <a href="{{ page.next_note.url | relative_url }}">{{ page.next_note.title }}</a>
+            {% endif %}
+          </div>
+        </nav>
+      {% endif %}
+    </div>
+
+    {% if page.note_toc %}
+      <aside class="note-toc" aria-label="Table of contents">
+        <div class="note-toc__inner">
+          <div class="note-toc__title">Contents</div>
+          <nav id="toc-sidebar" class="note-toc__nav"></nav>
+        </div>
+      </aside>
+    {% endif %}
+  </div>
 </div>

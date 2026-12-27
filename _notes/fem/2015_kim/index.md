@@ -13,7 +13,7 @@
 }</pre>
   </div>
   <figure class="book-cover">
-    <img src="https://media.springernature.com/full/springer-static/cover-hires/book/978-3-032-09708-8?as=webp" alt="Introduction to Nonlinear Finite Element Analysis cover" />
+    <img src="https://media.springernature.com/full/springer-static/cover-hires/book/978-3-032-09708-8?as=webp" alt="Introduction to Nonlinear Finite Element Analysis cover" onerror="this.onerror=null;this.src='/assets/img/notes/default-book-cover.svg';" />
     <figcaption>Introduction to Nonlinear Finite Element Analysis</figcaption>
   </figure>
 </div>
@@ -31,7 +31,7 @@
 
 ### Chapter 3 Element Analysis for Nonlinear Elastic Systems
 
-- [3.2 Stress and Strain Measures in Large Deformation](NLFEM_KIM_3.1.md)
+- [3.2 Stress and Strain Measures in Large Deformation](NLFEM_KIM_3.2.md)
 
 ### Chapter 4 Finite Element Analysis for Elastoplastic Problems
 
