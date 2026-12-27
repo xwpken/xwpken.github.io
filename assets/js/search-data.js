@@ -9,21 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-cv",
-          title: "cv",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-projects",
+  },{id: "nav-projects",
           title: "projects",
           description: "",
           section: "Navigation",
@@ -36,6 +22,13 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/notes/";
+          },
+        },{id: "nav-publications",
+          title: "publications",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
           },
         },{id: "note-notes-ai",
         title: "Artificial Intelligence",
@@ -57,6 +50,48 @@ ninja.data = [{
         section: "Notes",
         handler: () => {
           window.location.href = "/notes/ai/unified_diffusion/";
+        },
+      },{id: "note-notes-continuum-chen-01-stress",
+        title: "Chapter 1 Stress analysis",
+        description: "\u0026#92;left[",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/chen/01_stress/";
+        },
+      },{id: "note-notes-continuum-chen-02-strain",
+        title: "Chapter 2 Strain analysis",
+        description: "物体内物质点A的位置矢量 $\u0026#92;pmb{r}=x\u0026#92;pmb{e}\u0026#95;x+y\u0026#92;pmb{e}\u0026#95;y+z\u0026#92;pmb{e}\u0026#95;z$，外力作用下A的位置矢量变为 $\u0026#92;pmb{R}=x\u0026#39;\u0026#92;pmb{e}\u0026#95;x+y\u0026#39;\u0026#92;pmb{e}\u0026#95;y+z\u0026#39;\u0026#92;pmb{e}\u0026#95;z$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/chen/02_strain/";
+        },
+      },{id: "note-notes-continuum-chen",
+        title: "About this book",
+        description: "@book{Chen2007,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/chen/";
+        },
+      },{id: "note-notes-continuum",
+        title: "Continuum Mechanics",
+        description: "Notes on continuum mechanics, including vectors, tensors, stress, and strain.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/";
+        },
+      },{id: "note-notes-continuum-tensor-eigenchris",
+        title: "Tensors for begineers",
+        description: "+ **Tensor** : an object is ```invariant``` under a change of coordinates, and ...\\",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/tensor_eigenchris/";
+        },
+      },{id: "note-notes-continuum-tensor-holzapfel",
+        title: "Chapter 1 Introduction to Vectors and Tensors",
+        description: "**Kronecker delta**  $\u0026#92;,\u0026#92;delta\u0026#95;{ij} = \u0026#92;boldsymbol{e}\u0026#95;i\u0026#92;cdot\u0026#92;boldsymbol{e}\u0026#95;j$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/continuum/tensor_holzapfel/";
         },
       },{id: "note-notes-fem-2007-jacob-fish-fish-fem-1",
         title: "Chapter 2  Direct Approach for Discrete Systems",
@@ -177,6 +212,20 @@ ninja.data = [{
         handler: () => {
           window.location.href = "/notes/fem/2015_kim/";
         },
+      },{id: "note-notes-fem-2016-bonet",
+        title: "About this book",
+        description: "@book{bonet2016nonlinear,",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2016_bonet/";
+        },
+      },{id: "note-notes-fem-2016-bonet-kinematics",
+        title: "Chapter 4 Kinematics",
+        description: "motion of particle $\u0026#92;rightarrow$ mapping $\u0026#92;phi$",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/fem/2016_bonet/kinematics/";
+        },
       },{id: "note-notes-fem-civil-euler-bernoulli",
         title: "Euler-Bernoulli Beam Element",
         description: "The Euler-Bernoulli beam theory states that **cross-sections remain plane and perpendicular to the neutral axis after deformation**. This implies that transverse shear deformation is zero. The theory directly describes axial deformation and bending; torsion is not part of the original kinematic hypothesis but can be superimposed independently via Saint-Venant's torsion theory. The following derivations assume **linear elasticity** and **small deformations**. Extension to large deformations will be discussed later.",
@@ -190,27 +239,6 @@ ninja.data = [{
         section: "Notes",
         handler: () => {
           window.location.href = "/notes/fem/";
-        },
-      },{id: "note-notes-misc-chen-01-stress",
-        title: "Chapter 1 Stress analysis",
-        description: "\u0026#92;left[",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/misc/chen/01_stress/";
-        },
-      },{id: "note-notes-misc-chen-02-strain",
-        title: "Chapter 2 Strain analysis",
-        description: "物体内物质点A的位置矢量 $\u0026#92;pmb{r}=x\u0026#92;pmb{e}\u0026#95;x+y\u0026#92;pmb{e}\u0026#95;y+z\u0026#92;pmb{e}\u0026#95;z$，外力作用下A的位置矢量变为 $\u0026#92;pmb{R}=x\u0026#39;\u0026#92;pmb{e}\u0026#95;x+y\u0026#39;\u0026#92;pmb{e}\u0026#95;y+z\u0026#39;\u0026#92;pmb{e}\u0026#95;z$",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/misc/chen/02_strain/";
-        },
-      },{id: "note-notes-misc-chen",
-        title: "About this book",
-        description: "@book{Chen2007,",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/misc/chen/";
         },
       },{id: "note-notes-misc-cm-rxd-day-01",
         title: "理论架构",
@@ -277,17 +305,10 @@ ninja.data = [{
         },
       },{id: "note-notes-misc",
         title: "Miscellaneous",
-        description: "Notes on various topics in related to scientific computing, continuum mechanics, and numerical methods.",
+        description: "Notes on differential equations, scientific computing, and numerical methods.",
         section: "Notes",
         handler: () => {
           window.location.href = "/notes/misc/";
-        },
-      },{id: "note-notes-misc-kinematics-bonet",
-        title: "Chapter 4 Kinematics",
-        description: "motion of particle $\u0026#92;rightarrow$ mapping $\u0026#92;phi$",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/misc/kinematics_bonet/";
         },
       },{id: "note-notes-misc-linear-elasticity",
         title: "Linear elasticity",
@@ -345,19 +366,47 @@ ninja.data = [{
         handler: () => {
           window.location.href = "/notes/misc/python_ode/pyode_ch5/";
         },
-      },{id: "note-notes-misc-tensor-eigenchris",
-        title: "Tensors for begineers",
-        description: "+ **Tensor** : an object is ```invariant``` under a change of coordinates, and ...\\",
+      },{id: "note-notes-robots-readme",
+        title: "oh-my-robots",
+        description: "This repository contains my self-learning notes and code experiments for robot simulation.",
         section: "Notes",
         handler: () => {
-          window.location.href = "/notes/misc/tensor_eigenchris/";
+          window.location.href = "/notes/robots/README/";
         },
-      },{id: "note-notes-misc-tensor-holzapfel",
-        title: "Chapter 1 Introduction to Vectors and Tensors",
-        description: "**Kronecker delta**  $\u0026#92;,\u0026#92;delta\u0026#95;{ij} = \u0026#92;boldsymbol{e}\u0026#95;i\u0026#92;cdot\u0026#92;boldsymbol{e}\u0026#95;j$",
+      },{id: "note-notes-robots-demos-two-link",
+        title: "A two-link planar robot system",
+        description: "Jupyter notebook by Weipeng Xu.",
         section: "Notes",
         handler: () => {
-          window.location.href = "/notes/misc/tensor_holzapfel/";
+          window.location.href = "/notes/robots/demos/two_link/";
+        },
+      },{id: "note-notes-robots-notes-modern-robotics-readme",
+        title: "Modern Robotics",
+        description: "Reading notes for the Chinese paperback edition:",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/robots/notes/modern_robotics/README/";
+        },
+      },{id: "note-notes-robots-notes-modern-robotics-ch2-configuration-space",
+        title: "Chapter 2 Configuration Space",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/robots/notes/modern_robotics/ch2-configuration-space/";
+        },
+      },{id: "note-notes-robots-notes-tutorial-mujoco-01-basics",
+        title: "Tutorial 01 - Basics",
+        description: "Jupyter notebook by Weipeng Xu.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/robots/notes/tutorial_mujoco/01-basics/";
+        },
+      },{id: "note-notes-robots-notes-tutorial-mujoco-readme",
+        title: "MuJoCo Tutorial Notes",
+        description: "Notes and notebooks from working through MuJoCo.",
+        section: "Notes",
+        handler: () => {
+          window.location.href = "/notes/robots/notes/tutorial_mujoco/README/";
         },
       },{id: "projects-difflib",
           title: 'DiffLiB',
@@ -366,7 +415,7 @@ ninja.data = [{
               window.location.href = "/projects/difflib/";
             },},{id: "projects-femat",
           title: 'FEMAT',
-          description: "Finite Element Analysis in MATLAB with Python interface",
+          description: "Finite Element Analysis in MATLAB",
           section: "Projects",handler: () => {
               window.location.href = "/projects/femat/";
             },},{id: "projects-jax-fem",
