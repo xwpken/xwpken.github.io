@@ -366,47 +366,12 @@ ninja.data = [{
         handler: () => {
           window.location.href = "/notes/misc/python_ode/pyode_ch5/";
         },
-      },{id: "note-notes-robots-readme",
-        title: "oh-my-robots",
-        description: "This repository contains my self-learning notes and code experiments for robot simulation.",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/robots/README/";
-        },
-      },{id: "note-notes-robots-demos-two-link",
+      },{id: "note-notes-robots-two-link",
         title: "A two-link planar robot system",
         description: "Jupyter notebook by Weipeng Xu.",
         section: "Notes",
         handler: () => {
-          window.location.href = "/notes/robots/demos/two_link/";
-        },
-      },{id: "note-notes-robots-notes-modern-robotics-readme",
-        title: "Modern Robotics",
-        description: "Reading notes for the Chinese paperback edition:",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/robots/notes/modern_robotics/README/";
-        },
-      },{id: "note-notes-robots-notes-modern-robotics-ch2-configuration-space",
-        title: "Chapter 2 Configuration Space",
-        description: "Jupyter notebook by Weipeng Xu.",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/robots/notes/modern_robotics/ch2-configuration-space/";
-        },
-      },{id: "note-notes-robots-notes-tutorial-mujoco-01-basics",
-        title: "Tutorial 01 - Basics",
-        description: "Jupyter notebook by Weipeng Xu.",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/robots/notes/tutorial_mujoco/01-basics/";
-        },
-      },{id: "note-notes-robots-notes-tutorial-mujoco-readme",
-        title: "MuJoCo Tutorial Notes",
-        description: "Notes and notebooks from working through MuJoCo.",
-        section: "Notes",
-        handler: () => {
-          window.location.href = "/notes/robots/notes/tutorial_mujoco/README/";
+          window.location.href = "/notes/robots/two_link/";
         },
       },{id: "projects-difflib",
           title: 'DiffLiB',
